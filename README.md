@@ -1,4 +1,5 @@
 📊 Loan Eligibility Analysis (EDA Project)
+
 📌 Project Overview
 
 This project focuses on exploratory data analysis (EDA) of loan application data to understand the key factors that influence loan approval decisions. The analysis aims to uncover patterns, trends, and relationships within applicant financial and demographic data to support data-driven decision making in the lending domain.
